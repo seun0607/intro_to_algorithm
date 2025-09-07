@@ -1,0 +1,32 @@
+Algorithm SentenceAnalysis
+    Declare sentence as String
+    Declare length, words, vowels as Integer
+    Declare char as Character
+
+    Set length ← 0
+    Set words ← 0
+    Set vowels ← 0
+
+    Output "Enter a sentence ending with '.' : "
+    Input sentence
+
+    For i ← 1 to Length(sentence) do
+        char ← sentence[i]
+        length ← length + 1
+
+        If char = ' ' then
+            words ← words + 1
+        EndIf
+
+        If char in {a, e, i, o, u, A, E, I, O, U} then
+            vowels ← vowels + 1
+        EndIf
+    EndFor
+
+    // Add last word before the period
+    words ← words + 1
+
+    Output "Length of the sentence = ", length
+    Output "Number of words = ", words
+    Output "Number of vowels = ", vowels
+EndAlgorithm
